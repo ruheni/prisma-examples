@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@nestjs/common": "9.2.0",
-    "@nestjs/core": "9.2.0",
+    "@nestjs/core": "11.1.18",
     "@nestjs/platform-express": "9.2.0",
     "@prisma/client": "4.5.0",
     "reflect-metadata": "0.1.13",
